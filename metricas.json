@@ -177,7 +177,7 @@
    "n": 28
   }
  ],
- "_em": "2026-12-05T02:30:29.807906+00:00",
+ "_em": "2026-12-05T14:30:30.731083+00:00",
  "_seg_hora": [
   {
    "t": "2026-11-21T11:25-03:00",
@@ -3505,7 +3505,7 @@
   "ig_reels_avg_watch_time": 3115,
   "reels_skip_rate": 66.7,
   "ig_reels_video_view_total_time": 28041,
-  "lido_em": "2026-12-05T02:30:29.807906+00:00"
+  "lido_em": "2026-12-05T14:30:30.731083+00:00"
  },
  "b-s1-10-gato": {
   "reach": 10,
@@ -3518,7 +3518,7 @@
   "ig_reels_avg_watch_time": 1645,
   "reels_skip_rate": 90,
   "ig_reels_video_view_total_time": 16451,
-  "lido_em": "2026-12-05T02:30:29.807906+00:00"
+  "lido_em": "2026-12-05T14:30:30.731083+00:00"
  },
  "b-c-01-procuro-22": {
   "reach": 1,
@@ -3531,6 +3531,6 @@
   "ig_reels_avg_watch_time": 1051,
   "reels_skip_rate": 100,
   "ig_reels_video_view_total_time": 1051,
-  "lido_em": "2026-12-05T02:30:29.807906+00:00"
+  "lido_em": "2026-12-05T14:30:30.731083+00:00"
  }
 }
